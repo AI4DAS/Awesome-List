@@ -1,0 +1,3 @@
+[submodule "Location/GENIE"]
+	path = Location/GENIE
+	url = https://github.com/AI4DAS/GENIE.git
